@@ -1,0 +1,63 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+/* Blue Box */
+.box1 {
+  width: 130px;
+  height: 80px;
+  margin: 20px;
+  cursor: pointer;
+  transition: 0.5s;
+  background-color: blue;
+}
+
+.box1:hover {
+  transform: scale(2.3);
+}
+
+/* Hover Button */
+.button {
+  background-color: rgb(2, 156, 2);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.button:hover {
+  background-color: rgb(3, 104, 3);
+}
+
+.box2 {
+  width: 150px;
+  height: 100px;
+  background-color: crimson;
+  animation: move 3s ease-in-out infinite;
+}
+@keyframes move {
+  0% {
+    transform: translateX(0px);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(200px);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateX(0px);
+    opacity: 1;
+  }
+}
+.box3 {
+  width: 200px;
+
+  transition: 3s;
+}
+.image:hover {
+  opacity: 0;
+}

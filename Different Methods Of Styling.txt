@@ -18,4 +18,12 @@ margin gap from outside div
 border outline of div
 Case sensitive-->
 lower case upper case should be Different
-everytextshouldbeunique
+every text should be unique
+
+
+
+FLEX
+it is used to make the layout user-friendly/responsive.
+
+short cut
+.box{Box $ }*3

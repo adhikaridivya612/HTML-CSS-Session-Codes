@@ -24,6 +24,7 @@ body {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     font-style: italic;
     color: rgb(184, 123, 241);
+    text-decoration: underline;
 }
 .skil{
     text-decoration: underline;
@@ -40,6 +41,6 @@ button:hover {
 }
 #box:focus {
 background-color: pink;
-border:10px solid purple;
-color: aliceblue;
+border:10px solid #934093;
+color: rgb(128, 184, 233);
 }

@@ -1,0 +1,54 @@
+/* Main background */
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+}
+
+/* Main tribute card */
+section {
+  background-color: white;
+  border: 3px solid steelblue;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 30px auto;
+  width: 80%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Portrait image */
+.portrait {
+  width: 150px;
+  height: 170px;
+  border: 2px solid steelblue;
+  border-radius: 12px;
+}
+
+/* Main heading */
+h1 {
+  color: darkblue;
+  font-size: 26px;
+}
+
+/* Inspirational quote */
+h2 {
+  color: steelblue;
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Mountain image */
+.mountain {
+  width: 120px;
+  border-radius: 12px;
+}
+
+/* Biography */
+p {
+  color: rgb(44, 62, 80);
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: left;
+}

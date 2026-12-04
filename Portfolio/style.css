@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+/* blue header */
+.header {
+    background-color:rgb(34, 60, 138);
+    color: white;
+    text-align: center;
+    padding: 70px 20px 70px 20px;
+}
+ h1 {
+    margin: 0;
+    font-size: 50px;
+}
+
+ p {
+    margin: 25px ;
+    font-size: 25px;
+}
+
+/* dark blue navigation bar */
+.nav {
+    background-color: rgb(6, 40, 110);
+    text-align: center;
+    padding: 30px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    margin:  25px;
+}
+
+/* About Me card */
+.section {
+    width: 80%;
+    margin: 35px auto;
+    padding: 40px 40px 30px 40px;
+    border: 1px solid white;
+    border-radius: 15px;
+    background-color: whitesmoke;
+}
+
+ h2 {
+    color:rgb(21, 101, 184);
+    font-size: 40px;
+    margin-top: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgb(42, 106, 143);
+}
+
+h3 {
+    color: rgb(21, 101, 184);
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.section p {
+    color:gray;
+    font-size: 20px;
+}
+#about {
+        border-bottom: 2px solid rgb(42, 106, 143);
+}
